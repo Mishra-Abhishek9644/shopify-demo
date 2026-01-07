@@ -1,0 +1,2 @@
+[environments.development]
+store = "demo-dev-testing.myshopify.com"
